@@ -25,6 +25,18 @@ A comprehensive, cloud-native Human Resources and Payroll management system desi
 
 🔗 [GitHub Repo](https://github.com/ewceniza9009/litestaff)
 
+### 🎹 [SoundGig Studio](https://github.com/ewceniza9009/soundgig) (`v2.4.0`)
+> **Portable Live Keyboard Workstation — Real-Time Rust DSP Engine + Cross-Platform Stage UI (Windows & Android)**
+
+Built at the intersection of systems programming and live musicianship — a full stage workstation pairing a lock-free **Rust** audio engine (`soundgig-core`) with a tactile **Vite ES6 + CSS3** performance interface.
+
+- **Core Audio & MIDI APIs:** Native **Windows WASAPI** (`cpal` + Tauri v2) and **Android Google Oboe / AAudio** (38-symbol C-ABI FFI + JNI), with native USB/OTG MIDI (`midir` / Android MIDI API) and Web Audio browser fallback.
+- **Real-Time Engine:** 64-voice lossless `.sgig` rompler (Catmull-Rom interpolation, Patch Remain), 3-osc/SuperSaw VA synth, Studio FX rack, continuous Tonic Drone, Arpeggiator, 30s Looper, 12 Groove Loops, and 4×4 MPC Drum Kits — zero-allocation RT callbacks over lock-free `rtrb` SPSC rings with deferred-drop reclamation.
+- **Stage Ergonomics & Security:** 4-timbre live mixer, 88-key visual Split console, per-patch FX version history, isolated Kaoss X/Y Pad, Dark Studio / Sunlight Light themes, allow-listed native bridges, and Ed25519 + DPAPI/Keystore offline licensing.
+
+**Tech Stack:** `Rust` · `Tauri v2` · `Google Oboe / AAudio` · `WASAPI` · `Kotlin / JNI` · `Vite` · `JavaScript` · `CSS3`  
+**Links:** [Repository](https://github.com/ewceniza9009/soundgig) · [v2.4.0 Release](https://github.com/ewceniza9009/soundgig/releases/tag/v2.4.0) · [Wiki](https://github.com/ewceniza9009/soundgig/wiki)
+
 ### 🏢 NexPoint CRM (2026)
 An industry-grade, Customer Relationship Management system designed for scalability, security, and user cohesion. It leverages a modern technology stack to provide a comprehensive solution for managing customer interactions, sales pipelines, marketing campaigns, and support tickets.
 
