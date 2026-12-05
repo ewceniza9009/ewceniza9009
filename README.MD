@@ -35,7 +35,7 @@ Built at the intersection of systems programming and live musicianship — a ful
 - **Stage Ergonomics & Security:** 4-timbre live mixer, 88-key visual Split console, per-patch FX version history, isolated Kaoss X/Y Pad, Dark Studio / Sunlight Light themes, allow-listed native bridges, and Ed25519 + DPAPI/Keystore offline licensing.
 
 **Tech Stack:** `Rust` · `Tauri v2` · `Google Oboe / AAudio` · `WASAPI` · `Kotlin / JNI` · `Vite` · `JavaScript` · `CSS3`  
-**Links:** [Repository](https://github.com/ewceniza9009/soundgig) · [v2.4.0 Release](https://github.com/ewceniza9009/soundgig/releases/tag/v2.4.0) · [Wiki](https://github.com/ewceniza9009/soundgig/wiki)
+**Links:** [GitHub Repo](https://github.com/ewceniza9009/soundgig) · [v2.4.0 Release](https://github.com/ewceniza9009/soundgig/releases/tag/v2.4.0) · [Wiki](https://github.com/ewceniza9009/soundgig/wiki)
 
 ### 🏢 NexPoint CRM (2026)
 An industry-grade, Customer Relationship Management system designed for scalability, security, and user cohesion. It leverages a modern technology stack to provide a comprehensive solution for managing customer interactions, sales pipelines, marketing campaigns, and support tickets.
