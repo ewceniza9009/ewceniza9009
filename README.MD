@@ -25,7 +25,7 @@ A comprehensive, cloud-native Human Resources and Payroll management system desi
 
 🔗 [GitHub Repo](https://github.com/ewceniza9009/litestaff)
 
-### 🎹 [SoundGig Studio](https://github.com/ewceniza9009/soundgig) (`v2.4.0`)
+### 🎹 SoundGig Studio
 > **Portable Live Keyboard Workstation — Real-Time Rust DSP Engine + Cross-Platform Stage UI (Windows & Android)**
 
 Built at the intersection of systems programming and live musicianship — a full stage workstation pairing a lock-free **Rust** audio engine (`soundgig-core`) with a tactile **Vite ES6 + CSS3** performance interface.
